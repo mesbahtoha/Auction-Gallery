@@ -1,0 +1,36 @@
+.toha{
+    background-image: url("../../assets/Banner-min.jpg");
+    background-size: cover;
+    background-position: left;
+    height: 88.8vh;
+    padding: 120px;
+}
+.toha h2{
+    color: rgb(255, 255, 255);
+font-size: 38px;
+font-weight: 600;
+line-height: 125%;
+}
+.toha p{
+    opacity: 0.8;
+    color: rgb(255, 255, 255);
+font-size: 20px;
+font-weight: 200;
+line-height: 25px;
+
+
+}
+.toha button{
+    
+    border-radius: 35px;
+}
+@media screen and (max-width: 499px) {
+    .toha h2{
+        font-size: 30px;
+    }
+    .toha{
+        height: 64vh;
+        padding: 50px;
+        padding-top: 52px;
+    }
+}

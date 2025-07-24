@@ -1,0 +1,29 @@
+.fav p{
+color: rgb(14, 41, 84);
+font-size: 24px;
+font-weight: 500;
+line-height: 40px;
+letter-spacing: 0px;
+}
+.no h2{
+    color: rgb(0, 0, 0);
+font-size: 20px;
+font-weight: 500;
+line-height: 33px;
+letter-spacing: 0px;
+}
+.no p{
+    opacity: 0.7;
+color: rgb(0, 0, 0);
+font-size: 15px;
+font-weight: 400;
+line-height: 23px;
+letter-spacing: 0px;
+}
+.total{
+    color: rgb(0, 0, 0);
+font-size: 18px;
+font-weight: 400;
+line-height: 33px;
+letter-spacing: 0px;
+}

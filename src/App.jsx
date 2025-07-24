@@ -102,7 +102,7 @@ function App() {
       </div>
       <Footer></Footer>
     </>
-  ;
+  );
 }
 
 export default App;

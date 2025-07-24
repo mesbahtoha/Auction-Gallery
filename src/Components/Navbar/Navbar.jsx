@@ -1,4 +1,3 @@
-import React from "react";
 import myImg from './Img/myImg.png' ;
 
 const Navbar = () => {
